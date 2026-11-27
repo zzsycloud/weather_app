@@ -1,0 +1,28 @@
+# ---- Flutter / Dart ----
+weather_app/.dart_tool/
+weather_app/.packages
+weather_app/build/
+weather_app/.flutter-plugins
+weather_app/.flutter-plugins-dependencies
+weather_app/android/.gradle/
+weather_app/android/local.properties
+weather_app/android/app/.cxx/
+weather_app/ios/Pods/
+weather_app/ios/.symlinks/
+weather_app/ios/Flutter/Flutter.framework
+weather_app/ios/Flutter/Flutter.podspec
+**/*.iml
+
+# ---- IDE ----
+.idea/
+.vscode/
+
+# ---- 工具产物 ----
+.trae/
+.screenshots/
+.trae-html-share-packages/
+
+# ---- 系统 ----
+.DS_Store
+Thumbs.db
+desktop.ini
